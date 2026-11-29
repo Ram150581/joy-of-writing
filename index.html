@@ -349,6 +349,46 @@
   </div>
 </nav>
 
+<!-- UPCOMING EVENT: shows until the end of 13 Dec 2026 (India time), then hides itself.
+     Preview after that date with  ?preview=event -->
+<style>
+  .upev{background:linear-gradient(120deg,#2b2440 0%,#4a2f7a 100%);color:#fff;padding:18px 0;border-bottom:4px solid var(--sunny);}
+  .upev .wrap{max-width:1000px;}
+  .upev-in{display:flex;align-items:center;gap:20px;flex-wrap:wrap;justify-content:center;text-align:left;}
+  .upev-img{width:84px;height:auto;border-radius:12px;border:3px solid #fff;box-shadow:0 6px 16px rgba(0,0,0,.25);flex:0 0 auto;}
+  .upev-txt{flex:1 1 320px;min-width:0;}
+  .upev-pill{display:inline-block;background:var(--sunny);color:#5f4300;font-family:'Baloo 2';font-weight:800;
+      letter-spacing:.08em;font-size:.78rem;padding:3px 13px;border-radius:999px;}
+  .upev h2{font-size:clamp(1.35rem,3.4vw,1.9rem);margin:6px 0 2px;color:#fff;}
+  .upev h2 .hl{color:var(--sunny);}
+  .upev p{font-size:1rem;color:#e4def5;margin:0;}
+  .upev-btn{flex:0 0 auto;background:var(--coral);color:#fff;font-family:'Baloo 2';font-weight:700;font-size:1.05rem;
+      padding:13px 26px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25);
+      transition:transform .15s ease;display:inline-block;}
+  .upev-btn:hover{transform:translateY(-2px);}
+  @media(max-width:620px){.upev-in{text-align:center;}.upev-img{width:70px;}.upev-btn{width:100%;text-align:center;}}
+</style>
+<section class="upev" id="upcomingEvent" aria-label="Upcoming event">
+  <div class="wrap"><div class="upev-in">
+    <img class="upev-img" src="story-writing-workshop-poster.jpg" width="84" height="105" alt="Story Writing Workshop poster" loading="lazy">
+    <div class="upev-txt">
+      <span class="upev-pill">UPCOMING EVENT</span>
+      <h2>Story Writing <span class="hl">Workshop</span> in Vashi</h2>
+      <p>Sunday 13 December &middot; 11 am to 1 pm &middot; Analog House, Centonic, Vashi &middot; Ages 6 to 15</p>
+    </div>
+    <a class="upev-btn" href="story-writing-workshop.html">Click here for details &rarr;</a>
+  </div></div>
+</section>
+<script>
+(function(){
+  var today = new Date(Date.now() + 19800000).toISOString().slice(0,10);   /* India date */
+  var q = new URLSearchParams(location.search).get('preview');
+  if(today > '2026-12-13' && q !== 'event'){
+    var el = document.getElementById('upcomingEvent'); if(el) el.style.display = 'none';
+  }
+})();
+</script>
+
 
 <!-- CHILDREN'S DAY SPECIAL: shows itself from 7 Nov (teaser) to 14 Nov (India time) and vanishes after.
      Test any day with  ?preview=soon  (teaser),  ?preview=cd13  (13 Nov)  or  ?preview=cd  (14 Nov) -->
