@@ -1237,6 +1237,7 @@
       <div class="sp-today">
         <div class="sp-date" id="spDate"></div>
         <div class="sp-prompt" id="spPrompt"></div>
+        <button type="button" id="spSwap" style="background:none;border:none;color:#9b5de5;font-weight:600;cursor:pointer;margin-top:8px;font-family:inherit;font-size:.92rem;">🔄 Not feeling this one? Try another</button>
       </div>
       <button type="button" class="btn btn-primary" id="spDone" style="width:100%;">✅ I wrote it today!</button>
       <div class="sp-stats">
@@ -2367,7 +2368,113 @@
     'What does home mean to you? Do not mention a building.',
     'Write the opening line of a story you would love to read.',
     'Describe someone you love, without saying their name.',
-    'What do you hope you never forget?'
+    'What do you hope you never forget?',
+    /* ---- more prompts: the bank is now big enough that a child doing
+       a few a week will not see a repeat for months ---- */
+    'You find a key in your pocket that you have never seen before. What does it open?',
+    'Write about the loudest place you have ever been.',
+    'Your teacher walks in and says, "Today is going to be very different." What happens?',
+    'Describe the taste of your favourite fruit to an alien who has no tongue.',
+    'Write about a day when everything went wrong, and make the reader laugh.',
+    'A cloud follows you home. What does it want?',
+    'Write about the best present you ever gave someone.',
+    'What would the oldest tree in your city say if it could speak for one minute?',
+    'Invent a new festival for your street. How does everyone celebrate?',
+    'Write about a time you helped someone and did not tell anyone.',
+    'You wake up and can understand what birds are saying. What do you hear?',
+    'Describe the sound of your home at night.',
+    'Write a story that begins: "Nobody believed me, but I saw it with my own eyes."',
+    'What does your pillow know about you?',
+    'Write about a time you were lost, even for a few minutes.',
+    'If your favourite food could run away, where would it go?',
+    'A new child joins your class and will not speak to anyone. What is going on?',
+    'Describe a smell that brings back a memory.',
+    'Write about the best game you have ever played, so a reader wants to play it too.',
+    'You are the smallest person in the world for one day. What do you do?',
+    'Write about something that looks ordinary but is secretly magical.',
+    'What would you say to yourself one year ago?',
+    'Your umbrella has a mind of its own. What does it do on a rainy day?',
+    'Write about a time you were proud of someone else.',
+    'Describe your school at 6 in the morning, before anyone arrives.',
+    'The moon is missing tonight. What happened?',
+    'Write about a very small thing that felt very big.',
+    'A letter arrives for you with no name on the envelope. What is inside?',
+    'Write about the last time you felt really nervous, and what happened next.',
+    'You can swap lives with anyone for one day. Who do you pick, and what do you learn?',
+    'Write the story of a lost button.',
+    'Describe the best sunset or sunrise you have ever seen without using the word "orange".',
+    'A robot is trying to learn how to laugh. Help it.',
+    'Write about something you are very good at, and how you got good at it.',
+    'The lift in your building opens on a floor that does not exist. What is there?',
+    'Write about a person who always makes you feel better.',
+    'What would a day with no phones, TV or screens look like for you?',
+    'You find a tiny boat floating in a puddle. Who is sailing it?',
+    'Write about a time you said sorry and meant it.',
+    'Describe the feeling of the first day of the holidays.',
+    'A stray dog follows you all the way home. What does it want to tell you?',
+    'Write about a rule you think should be changed, and why.',
+    'You have one wish that must help someone else. What do you wish for?',
+    'What is the funniest thing that ever happened at a family function?',
+    'Write about something you made with your own hands.',
+    'The clock in your house stops, and only you notice. What do you do?',
+    'Describe a place that feels like a hug.',
+    'Write a story that starts with a sneeze.',
+    'What does your bag, shoe or water bottle think of you?',
+    'You discover a secret room behind your cupboard. Write what you see.',
+    'Write about a time you tried something new and it did not go as planned.',
+    'Describe the busiest place you know, as if you are a bird looking down.',
+    'Write about an old photograph. Who is in it, and what happened just before it was taken?',
+    'If you could be any animal for a day, which would you choose, and what would you do?',
+    'Your best friend tells you a secret. Write the moment right after.',
+    'Write about the worst weather you have been out in.',
+    'A street vendor is selling something very strange today. What is it?',
+    'Describe the last dream you remember.',
+    'Write about a day you will remember for the rest of your life.',
+    'You are the first person to arrive at the school fair. What do you see?',
+    'Write about someone who taught you something important.',
+    'An ordinary stone in your garden begins to glow. What happens?',
+    'What is the best advice anyone has given you?',
+    'Write a story told by a pencil.',
+    'You step into a lift and press a button you have never noticed before. Where does it take you?',
+    'Describe your kitchen when everyone is cooking at once.',
+    'Write about a time you were left out, and how it felt.',
+    'What would your pet say about you if it wrote a diary?',
+    'The last biscuit in the tin has a note inside. What does it say?',
+    'Write about a place you would love to visit, as if you are already there.',
+    'Describe the moment just before a cricket ball is bowled.',
+    'A river in your town suddenly starts flowing backwards. Why?',
+    'Write about something you are looking forward to.',
+    'You are given the job of naming a new colour, a new fruit and a new planet. What do you pick?',
+    'Write about a time you felt really proud of yourself.',
+    'Describe the best thing about the monsoon.',
+    'The shopkeeper hands you change, and one coin is very old. Where did it come from?',
+    'Write a story in which the hero is a very tired mosquito.',
+    'What is the first thing you would build if you had endless blocks?',
+    'Write about a friendship that began in an unexpected way.',
+    'You are the narrator of a day in your own life. Describe the next five minutes.',
+    'Write about a day when you were very, very hungry.',
+    'The school bell rings, but nobody comes out. What is happening inside?',
+    'Describe a game you invented with friends. What are the rules?',
+    'Write about a place where you feel completely yourself.',
+    'A kite lands on your balcony with a message tied to it. What does it say?',
+    'Write about the strangest thing you have ever eaten.',
+    'You find an old diary on a bus seat. Write the first line you read.',
+    'Describe the way your grandparents tell stories.',
+    'Write about a time when you had to be patient.',
+    'What happens when the lights go out in your whole building?',
+    'Write about the best part of a long train or car journey.',
+    'A giant footprint appears in the playground. Whose is it?',
+    'Write about a tradition in your family you would like to keep forever.',
+    'You can freeze time for one minute. What do you do with it?',
+    'Describe your favourite sound in the world.',
+    'Write a story about the fifth person on a bench of four.',
+    'What does the world look like to an ant on your window sill?',
+    'Write about a time you laughed so hard you could not speak.',
+    'You hear a knock at the window, three floors up. Who is it?',
+    'Write about what makes you feel strong.',
+    'A shopkeeper tells you everything in his shop is free today, but you must tell a story first. What do you tell?',
+    'Describe someone who is a great listener.',
+    'Write the last page of a story you have not written yet.'
   ];
   var KEY='jow_spark_v1';
   var dateEl=document.getElementById('spDate'),promptEl=document.getElementById('spPrompt');
@@ -2385,7 +2492,30 @@
   }
   var today=new Date();
   dateEl.textContent=today.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long'});
-  promptEl.textContent=P[dayNum(today)%P.length];
+  /* Today's prompt. Every prompt is used once per cycle, then the bank is
+     reshuffled with a new order, so the sequence never repeats the same way
+     and the same prompt never appears two days running at a cycle boundary.
+     The day number uses the child's local calendar date, so it changes at
+     midnight, not at 5:30 am. */
+  function localDay(d){return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5);}
+  function seeded(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;var t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+  function order(cycle){
+    var a=P.map(function(_,i){return i;}),r=seeded(cycle*7919+104729);
+    for(var i=a.length-1;i>0;i--){var j=Math.floor(r()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}
+    return a;
+  }
+  function promptFor(d){
+    var n=localDay(d),N=P.length,cyc=Math.floor(n/N),pos=n%N,o=order(cyc);
+    if(pos===0&&cyc>0){var prevLast=order(cyc-1)[N-1];if(o[0]===prevLast){var t=o[0];o[0]=o[1];o[1]=t;}}
+    return o[pos];
+  }
+  var curIdx=promptFor(today);
+  promptEl.textContent=P[curIdx];
+  var swapBtn=document.getElementById('spSwap');
+  if(swapBtn)swapBtn.addEventListener('click',function(){
+    var n=curIdx;while(n===curIdx||n===promptFor(today))n=Math.floor(Math.random()*P.length);
+    curIdx=n;promptEl.textContent=P[n];
+  });
 
   function render(){
     var s=load(),cur=streak(s.days);
